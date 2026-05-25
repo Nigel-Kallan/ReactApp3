@@ -52,4 +52,30 @@ src/
  │    │     └── taskService.js
  │    │
  │    └── page.js
- 
+
+
+**Installation**
+
+Clone the repository:
+
+git clone https://github.com/Nigel-Kallan/ReactApp3.git
+
+
+**Install dependencies:**
+
+npm install
+
+
+
+**Run the development server:**
+
+npm run dev
+
+
+**Open:**
+
+http://localhost:3000
+
+
+Author
+Nigel Kallan
